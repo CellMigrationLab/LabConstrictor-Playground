@@ -1,4 +1,4 @@
-"""The Tools release that the installers pin and the one the Colab notebook installs must be the same tag."""
+"""The Tools release that the installers pin and the one the Colab notebook installs from PyPI must be the same tag."""
 
 import json
 import re
@@ -21,5 +21,7 @@ def test_installers_and_notebook_use_the_same_tools_tag() -> None:
     bat = _pin(SCRIPTS / "post_install.bat", r'^\s*SET "LC_TOOLS_PIN=([^"]+)"')
     assert sh == bat
     sources = "".join(json.loads(NOTEBOOK.read_text(encoding="utf-8"))["cells"][2]["source"])
-    assert f"LabConstrictor-Tools/archive/refs/tags/{sh}.zip" in sources
-    assert "LabConstrictor-Tools/archive/refs/heads" not in sources
+    # pip reads the tag (v0.3.0-alpha.6) as the PyPI version 0.3.0a6, so the notebook names the same string as the installers.
+    installs = re.findall(r"^\s*!pip install\b.*\blabconstrictor-tools\b.*$", sources, flags=re.MULTILINE)
+    assert installs == [f'    !pip install -q "labconstrictor-tools=={sh}"'], installs
+    assert "LabConstrictor-Tools/archive" not in sources
