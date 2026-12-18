@@ -1,7 +1,7 @@
 # Lock file of requirements.txt: every package the installer installs with pip, with its exact version.
 # Written by .tools/python/lock_requirements.py (uv 0.13.3, universal resolution for Python 3.12); do not edit it by hand.
 # It is written again only when requirements.txt, the Python or JupyterLab version changes (see the fingerprint below).
-# lock-input: sha256:ff287d02222f1088efa48e6d6d57c7ff03507e7c96ecdac53165c6bcb136d7b4
+# lock-input: sha256:3b660834ee62f292b0470ac8b059e541ad2f4a9ed2ae503fe53f00d676f824a1
 
 asttokens==3.0.2
 colorama==0.4.6 ; sys_platform == 'win32'
@@ -9,14 +9,14 @@ comm==0.2.3
 contourpy==1.4.0
 cycler==0.12.1
 executing==2.3.0
-filelock==4.2.10
-fonttools==4.68.0
+filelock==4.6.2
+fonttools==4.69.1
 fsspec==2026.9.0
-imageio==2.38.1
-ipython==9.18.1
-ipython-pygments-lexers==1.1.1
+imageio==2.38.2
+ipython==9.19.1
+ipython-pygments-lexers==1.2.0
 ipywidgets==8.1.7
-jedi==0.20.1
+jedi==0.20.2
 jinja2==3.1.6
 jl-hidecode==0.0.1
 jupyterlab-widgets==3.0.17
@@ -42,9 +42,9 @@ nvidia-cusparselt-cu12==0.7.1 ; platform_machine == 'x86_64' and sys_platform ==
 nvidia-nccl-cu12==2.27.3 ; platform_machine == 'x86_64' and sys_platform == 'linux'
 nvidia-nvjitlink-cu12==12.8.93 ; platform_machine == 'x86_64' and sys_platform == 'linux'
 nvidia-nvtx-cu12==12.8.90 ; platform_machine == 'x86_64' and sys_platform == 'linux'
-packaging==26.3
+packaging==26.4
 pandas==2.2.2
-parso==0.8.7
+parso==0.8.8
 pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
 pillow==13.0.0
 prompt-toolkit==3.0.53
@@ -52,7 +52,7 @@ psutil==7.2.2 ; sys_platform != 'android' and sys_platform != 'cygwin' and sys_p
 ptyprocess==0.7.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
 pure-eval==0.2.4
 pygments==2.21.0
-pyparsing==3.3.3
+pyparsing==3.3.4
 python-dateutil==4.0.0
 pytz==2026.6
 scikit-image==0.26.0
@@ -65,5 +65,5 @@ traitlets==5.16.1
 triton==3.4.0 ; platform_machine == 'x86_64' and sys_platform == 'linux'
 typing-extensions==4.16.0
 tzdata==2026.6
-wcwidth==0.9.4
+wcwidth==0.9.6
 widgetsnbextension==4.0.16
